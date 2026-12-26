@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "campaign": "ARSENAL / CYBER OPS",
+  "callsign": "SonicBoom",
+  "classification": "C++",
+  "glyph": "◇",
+  "monogram": "SO",
+  "palette": {
+    "id": "acid",
+    "accent": "#C1FF4D",
+    "name": "Acid Terminal"
+  },
+  "source": {
+    "fullName": "hardenedlinux/SonicBoom",
+    "url": "https://github.com/hardenedlinux/SonicBoom",
+    "license": "GPL-3.0"
+  },
+  "description": "SonicBoom is a compiler-first PyTorch alternative for language, vision, audio, and training. It builds on proven kernels and pushes performance further through compiler optimization, with native HTTP serving powered by GNU Artanis."
+}
